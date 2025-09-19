@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Básica de Factores de Riesgo Laboral</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c5aa0;
+            --secondary: #f5f5f5;
+            --accent: #ff7a00;
+            --danger: #e53935;
+            --warning: #ffb300;
+            --success: #43a047;
+            --light: #ffffff;
+            --dark: #333333;
+            --gray-light: #f8f9fa;
+            --gray: #6c757d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: #fafafa;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Improved Header Styles --- */
+        header {
+            background-color: var(--light);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .logo i {
+            font-size: 1.8rem;
+            color: var(--primary);
+        }
+
+        .logo h1 {
+            margin: 0;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .logo p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #555;
+            font-weight: 400;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease, transform 0.2s ease;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+
+        /* Hero Section - Modernizado */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://cdn.prod.website-files.com/6253f1e1d10a206d20b01dbe/6290c33c2ab35f7a1e58eb63_prefvencion-riesgos-laborarles-entorno-actual-dokify.png');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--light);
+            padding: 0 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            font-weight: 300;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--light);
+            padding: 14px 36px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.05rem;
+            box-shadow: 0 4px 15px rgba(255, 122, 0, 0.3);
+        }
+
+        .btn:hover {
+            background-color: #e06c00;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 122, 0, 0.5);
+        }
+
+        /* Introduction Section */
+        .intro {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+
+        .intro h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        .intro p {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            font-size: 1.1rem;
+        }
+
+        .risk-icons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .risk-icon {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 120px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .risk-icon:hover {
+            transform: translateY(-5px);
+        }
+
+        .risk-icon i {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .risk-icon h3 {
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Risk Types Section */
+        .risk-types {
+            padding: 80px 0;
+            background-color: var(--secondary);
+        }
+
+        .risk-types h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .tab-btn {
+            padding: 10px 20px;
+            background-color: var(--light);
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .tab-btn.active, .tab-btn:hover {
+            background-color: var(--primary);
+            color: var(--light);
+        }
+
+        .tab-content {
+            display: none;
+            background-color: var(--light);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            animation: fadeIn 0.5s;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .risk-header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .risk-icon-large {
+            font-size: 3rem;
+            color: var(--primary);
+        }
+
+        .risk-image {
+            width: 100%;
+            max-width: 400px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .risk-features, .risk-examples {
+            margin: 20px 0;
+        }
+
+        .risk-features h4, .risk-examples h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .risk-features ul, .risk-examples ul {
+            padding-left: 20px;
+        }
+
+        .risk-features li, .risk-examples li {
+            margin-bottom: 8px;
+        }
+
+        /* IPERC Matrix */
+        .iperc {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+
+        .iperc h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        .iperc-controls {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .filter-select {
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+
+        .iperc-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 auto;
+            background-color: var(--light);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .iperc-table th {
+            background-color: var(--primary);
+            color: var(--light);
+            padding: 15px;
+            text-align: left;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .iperc-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .iperc-table tr:hover {
+            background-color: rgba(44, 90, 160, 0.05);
+        }
+
+        .risk-level {
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-weight: 500;
+            text-align: center;
+            display: inline-block;
+            min-width: 80px;
+        }
+
+        .risk-low {
+            background-color: var(--success);
+            color: var(--light);
+        }
+
+        .risk-medium {
+            background-color: var(--warning);
+            color: var(--dark);
+        }
+
+        .risk-high {
+            background-color: var(--accent);
+            color: var(--light);
+        }
+
+        .risk-critical {
+            background-color: var(--danger);
+            color: var(--light);
+        }
+
+        /* Control Hierarchy */
+        .controls {
+            padding: 80px 0;
+            background-color: var(--secondary);
+        }
+
+        .controls h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        .hierarchy-container {
+            display: flex;
+            justify-content: center;
+            margin: 50px 0;
+        }
+
+        .hierarchy-pyramid {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .pyramid-level {
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            margin: 5px 0;
+            background-color: var(--light);
+            border: 2px solid var(--primary);
+            position: relative;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .pyramid-level:hover {
+            background-color: var(--primary);
+            color: var(--light);
+            transform: scale(1.02);
+        }
+
+        .pyramid-level h3 {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .pyramid-level img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            margin: 10px auto;
+            display: block;
+        }
+
+        .level-1 { width: 100%; }
+        .level-2 { width: 85%; }
+        .level-3 { width: 70%; }
+        .level-4 { width: 55%; }
+        .level-5 { width: 40%; }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+
+        .gallery h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .gallery-content {
+            padding: 20px;
+            background-color: var(--light);
+        }
+
+        .gallery-content h3 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        /* Norms & Resources */
+        .resources {
+            padding: 80px 0;
+            background-color: var(--secondary);
+        }
+
+        .resources h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+
+        .norms-list {
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+
+        .norm-item {
+            padding: 20px;
+            margin-bottom: 20px;
+            background-color: var(--light);
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .norm-item h3 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .norm-item p {
+            margin-bottom: 15px;
+        }
+
+        .download-btns {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .download-btn {
+            background-color: var(--primary);
+            color: var(--light);
+        }
+
+        .download-btn:hover {
+            background-color: #1e4a80;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: var(--light);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Tooltip */
+        .tooltip {
+            position: relative;
+            display: inline-block;
+        }
+
+        .tooltip .tooltiptext {
+            visibility: hidden;
+            width: 200px;
+            background-color: var(--dark);
+            color: var(--light);
+            text-align: center;
+            border-radius: 6px;
+            padding: 10px;
+            position: absolute;
+            z-index: 1;
+            bottom: 125%;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0;
+            transition: opacity 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .tooltip:hover .tooltiptext {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+                padding: 1rem 0;
+            }
+
+            .nav-menu {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+                width: 100%;
+            }
+
+            .nav-link {
+                font-size: 0.9rem;
+                padding: 8px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+                align-self: flex-end;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .tabs {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .tab-btn {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .risk-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hierarchy-pyramid {
+                max-width: 100%;
+            }
+
+            .level-1, .level-2, .level-3, .level-4, .level-5 {
+                width: 100% !important;
+            }
+
+            .iperc-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .risk-icons {
+                gap: 15px;
+            }
+
+            .risk-icon {
+                width: 100px;
+            }
+
+            .risk-icon i {
+                font-size: 2rem;
+            }
+
+            .download-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-hard-hat"></i>
+                <div>
+                    <h1>Guía Básica de Factores de Riesgo</h1>
+                    <p>Laboral</p>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#tipos-riesgos" class="nav-link">Tipos de Riesgos</a></li>
+                    <li><a href="#matriz-iperc" class="nav-link">Matriz IPERC</a></li>
+                    <li><a href="#controles" class="nav-link">Controles</a></li>
+                    <li><a href="#normativa" class="nav-link">Normativa</a></li>
+                    <li><a href="#recursos" class="nav-link">Recursos</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h2>Identifica, evalúa y controla los riesgos laborales con nuestra guía</h2>
+            <p>Una herramienta esencial para profesionales de seguridad y salud en el trabajo, estudiantes y empleadores comprometidos con la prevención.</p>
+            <a href="#tipos-riesgos" class="btn">Explorar riesgos</a>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro">
+        <div class="container">
+            <h2>¿Qué son los factores de riesgo laboral?</h2>
+            <p>Los factores de riesgo laboral son todas aquellas condiciones, situaciones o características del entorno de trabajo que pueden causar daño a la salud de los trabajadores. Identificarlos, evaluarlos y controlarlos es fundamental para prevenir accidentes y enfermedades ocupacionales.</p>
+            
+            <div class="risk-icons">
+                <div class="risk-icon">
+                    <i class="fas fa-volume-up"></i>
+                    <h3>Físico</h3>
+                </div>
+                <div class="risk-icon">
+                    <i class="fas fa-flask"></i>
+                    <h3>Químico</h3>
+                </div>
+                <div class="risk-icon">
+                    <i class="fas fa-virus"></i>
+                    <h3>Biológico</h3>
+                </div>
+                <div class="risk-icon">
+                    <i class="fas fa-chair"></i>
+                    <h3>Ergonómico</h3>
+                </div>
+                <div class="risk-icon">
+                    <i class="fas fa-brain"></i>
+                    <h3>Psicosocial</h3>
+                </div>
+                <div class="risk-icon">
+                    <i class="fas fa-cogs"></i>
+                    <h3>Mecánico</h3>
+                </div>
+                <div class="risk-icon">
+                    <i class="fas fa-building"></i>
+                    <h3>Locativo</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Risk Types Section -->
+    <section class="risk-types" id="tipos-riesgos">
+        <div class="container">
+            <h2>Tipos de Riesgos Laborales</h2>
+            
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="fisico">Físico</button>
+                <button class="tab-btn" data-tab="quimico">Químico</button>
+                <button class="tab-btn" data-tab="biologico">Biológico</button>
+                <button class="tab-btn" data-tab="ergonomico">Ergonómico</button>
+                <button class="tab-btn" data-tab="psicosocial">Psicosocial</button>
+                <button class="tab-btn" data-tab="mecanico">Mecánico</button>
+                <button class="tab-btn" data-tab="locativo">Locativo</button>
+            </div>
+
+            <!-- Físico Tab -->
+            <div id="fisico" class="tab-content active">
+                <div class="risk-header">
+                    <i class="fas fa-volume-up risk-icon-large"></i>
+                    <div>
+                        <h3>Riesgo Físico</h3>
+                        <p>Factores del entorno laboral relacionados con agentes físicos como ruido, vibraciones, temperaturas extremas, radiaciones, etc.</p>
+                    </div>
+                </div>
+                <img src="https://isanidad.com/wp-content/uploads/2018/03/Ruido-trabajo.jpg" class="risk-image">
+                
+                <div class="risk-features">
+                    <h4>Características principales:</h4>
+                    <ul>
+                        <li>Presencia de ruido por encima de los límites permisibles</li>
+                        <li>Exposición a temperaturas extremas (frío/calor)</li>
+                        <li>Vibraciones en herramientas o maquinaria</li>
+                        <li>Radiaciones ionizantes o no ionizantes</li>
+                        <li>Iluminación inadecuada</li>
+                    </ul>
+                </div>
+                
+                <div class="risk-examples">
+                    <h4>Ejemplos concretos:</h4>
+                    <ul>
+                        <li>Operarios en plantas de producción expuestos a ruido constante</li>
+                        <li>Trabajadores en cámaras frigoríficas sin protección térmica adecuada</li>
+                        <li>Personal de soldadura expuesto a radiación UV sin protección ocular</li>
+                        <li>Conductores de maquinaria pesada que experimentan vibraciones prolongadas</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Químico Tab -->
+            <div id="quimico" class="tab-content">
+                <div class="risk-header">
+                    <i class="fas fa-flask risk-icon-large"></i>
+                    <div>
+                        <h3>Riesgo Químico</h3>
+                        <p>Exposición a sustancias químicas que pueden ingresar al organismo por inhalación, ingestión, contacto dérmico o absorción.</p>
+                    </div>
+                </div>
+                <img src="https://www.iprl.edu.mx/assets/images/img-articulos/img_riesgosq.png" alt="Manipulación de productos químicos" class="risk-image">
+                
+                <div class="risk-features">
+                    <h4>Características principales:</h4>
+                    <ul>
+                        <li>Presencia de sustancias tóxicas, corrosivas, inflamables o reactivas</li>
+                        <li>Falta de ventilación adecuada en áreas de manipulación</li>
+                        <li>Almacenamiento inadecuado de productos químicos</li>
+                        <li>Falta de hojas de seguridad (MSDS/SDS)</li>
+                        <li>Manipulación sin EPP adecuado</li>
+                    </ul>
+                </div>
+                
+                <div class="risk-examples">
+                    <h4>Ejemplos concretos:</h4>
+                    <ul>
+                        <li>Personal de limpieza que manipula productos de limpieza sin guantes</li>
+                        <li>Trabajadores en laboratorios sin campanas de extracción</li>
+                        <li>Pintores expuestos a disolventes sin mascarillas adecuadas</li>
+                        <li>Operarios en plantas químicas sin monitoreo de atmósfera</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Biológico Tab -->
+            <div id="biologico" class="tab-content">
+                <div class="risk-header">
+                    <i class="fas fa-virus risk-icon-large"></i>
+                    <div>
+                        <h3>Riesgo Biológico</h3>
+                        <p>Exposición a microorganismos, parásitos, virus, bacterias, hongos y otros agentes biológicos que pueden causar enfermedades.</p>
+                    </div>
+                </div>
+                <img src="https://img.interempresas.net/fotos/1860334.jpeg" class="risk-image">
+                
+                <div class="risk-features">
+                    <h4>Características principales:</h4>
+                    <ul>
+                        <li>Contacto con fluidos corporales, tejidos o secreciones</li>
+                        <li>Manipulación de muestras biológicas sin protección</li>
+                        <li>Trabajo con animales o sus residuos</li>
+                        <li>Ambientes con moho o bacterias por falta de limpieza</li>
+                        <li>Falta de protocolos de bioseguridad</li>
+                    </ul>
+                </div>
+                
+                <div class="risk-examples">
+                    <h4>Ejemplos concretos:</h4>
+                    <ul>
+                        <li>Personal de salud expuesto a pacientes con enfermedades infecciosas</li>
+                        <li>Trabajadores de laboratorios microbiológicos</li>
+                        <li>Personal de limpieza en hospitales sin protocolos adecuados</li>
+                        <li>Veterinarios y trabajadores en granjas</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Ergonómico Tab -->
+            <div id="ergonomico" class="tab-content">
+                <div class="risk-header">
+                    <i class="fas fa-chair risk-icon-large"></i>
+                    <div>
+                        <h3>Riesgo Ergonómico</h3>
+                        <p>Factores relacionados con la interacción entre el trabajador, su puesto de trabajo, herramientas y tareas que pueden generar trastornos músculo-esqueléticos.</p>
+                    </div>
+                </div>
+                <img src="https://www.cetys.mx/educon/wp-content/uploads/2021/08/evita-lesiones-con-estos-tips-de-ergonomia-y-bienestar-en-casa_0-scaled.jpg" alt="Postura incorrecta frente a computadora" class="risk-image">
+                
+                <div class="risk-features">
+                    <h4>Características principales:</h4>
+                    <ul>
+                        <li>Posturas forzadas o mantenidas por largos periodos</li>
+                        <li>Repetición de movimientos</li>
+                        <li>Falta de mobiliario ergonómico</li>
+                        <li>Manipulación manual de cargas pesadas</li>
+                        <li>Iluminación inadecuada que fuerza la vista</li>
+                    </ul>
+                </div>
+                
+                <div class="risk-examples">
+                    <h4>Ejemplos concretos:</h4>
+                    <ul>
+                        <li>Operadores de computadora con sillas no ajustables</li>
+                        <li>Trabajadores en línea de producción con movimientos repetitivos</li>
+                        <li>Almacenistas que levantan cargas pesadas sin técnica adecuada</li>
+                        <li>Personal de recepción con monitores mal posicionados</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Psicosocial Tab -->
+            <div id="psicosocial" class="tab-content">
+                <div class="risk-header">
+                    <i class="fas fa-brain risk-icon-large"></i>
+                    <div>
+                        <h3>Riesgo Psicosocial</h3>
+                        <p>Factores relacionados con el diseño, organización y gestión del trabajo, así como su contexto social que pueden afectar el bienestar psicológico.</p>
+                    </div>
+                </div>
+                <img src="https://www.psicoterapialasal.com/wp-content/uploads/2024/01/mujer-con-estres-en-el-trabajo-1.jpg" alt="Persona estresada en el trabajo" class="risk-image">
+                
+                <div class="risk-features">
+                    <h4>Características principales:</h4>
+                    <ul>
+                        <li>Exceso de carga de trabajo</li>
+                        <li>Falta de reconocimiento o recompensa</li>
+                        <li>Relaciones interpersonales conflictivas</li>
+                        <li>Falta de autonomía en el trabajo</li>
+                        <li>Turnos rotativos o nocturnos prolongados</li>
+                    </ul>
+                </div>
+                
+                <div class="risk-examples">
+                    <h4>Ejemplos concretos:</h4>
+                    <ul>
+                        <li>Personal de call center con metas inalcanzables</li>
+                        <li>Trabajadores con jefes autoritarios o abusivos</li>
+                        <li>Empleados con inseguridad laboral constante</li>
+                        <li>Profesionales con horarios inflexibles y sin equilibrio vida-trabajo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mecánico Tab -->
+            <div id="mecanico" class="tab-content">
+                <div class="risk-header">
+                    <i class="fas fa-cogs risk-icon-large"></i>
+                    <div>
+                        <h3>Riesgo Mecánico</h3>
+                        <p>Relacionado con el uso de máquinas, equipos, herramientas y su interacción con los trabajadores que pueden generar accidentes.</p>
+                    </div>
+                </div>
+                <img src="https://www.tygom.es/wp-content/uploads/2022/05/que-es-operador-maquinaria.jpg" alt="Maquinaria industrial con protecciones" class="risk-image">
+                
+                <div class="risk-features">
+                    <h4>Características principales:</h4>
+                    <ul>
+                        <li>Máquinas sin protecciones o resguardos</li>
+                        <li>Falta de mantenimiento preventivo</li>
+                        <li>Operación por personal no capacitado</li>
+                        <li>Herramientas en mal estado</li>
+                        <li>Falta de procedimientos de bloqueo/etiquetado (LOTO)</li>
+                    </ul>
+                </div>
+                
+                <div class="risk-examples">
+                    <h4>Ejemplos concretos:</h4>
+                    <ul>
+                        <li>Operarios que trabajan con prensas sin protecciones</li>
+                        <li>Personal que realiza mantenimiento sin procedimientos de bloqueo</li>
+                        <li>Uso de herramientas eléctricas con cables dañados</li>
+                        <li>Trabajadores que operan maquinaria sin entrenamiento adecuado</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Locativo Tab -->
+            <div id="locativo" class="tab-content">
+                <div class="risk-header">
+                    <i class="fas fa-building risk-icon-large"></i>
+                    <div>
+                        <h3>Riesgo Locativo</h3>
+                        <p>Relacionado con las condiciones físicas del lugar de trabajo, su infraestructura, diseño y mantenimiento.</p>
+                    </div>
+                </div>
+                <img src="https://www.shutterstock.com/image-photo/poor-construction-concrete-steps-on-600nw-2433769507.jpg" alt="Escaleras con barandillas y señalización" class="risk-image">
+                
+                <div class="risk-features">
+                    <h4>Características principales:</h4>
+                    <ul>
+                        <li>Pisos resbaladizos, irregulares o con obstáculos</li>
+                        <li>Falta de señalización de peligros o rutas de evacuación</li>
+                        <li>Escaleras sin barandillas o en mal estado</li>
+                        <li>Iluminación insuficiente en pasillos o áreas de trabajo</li>
+                        <li>Ventilación inadecuada</li>
+                    </ul>
+                </div>
+                
+                <div class="risk-examples">
+                    <h4>Ejemplos concretos:</h4>
+                    <ul>
+                        <li>Almacenes con pasillos obstruidos por materiales</li>
+                        <li>Oficinas sin señalización de salidas de emergencia</li>
+                        <li>Áreas de trabajo con cables eléctricos cruzando pasillos</li>
+                        <li>Baños o áreas comunes sin mantenimiento adecuado</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IPERC Matrix Section -->
+    <section class="iperc" id="matriz-iperc">
+        <div class="container">
+            <h2>Matriz IPERC</h2>
+            <p style="text-align: center; margin-bottom: 30px;">Identificación de Peligros, Evaluación de Riesgos y Determinación de Controles</p>
+            
+            <div class="iperc-controls">
+                <select class="filter-select" id="filter-puesto">
+                    <option value="">Todos los puestos</option>
+                    <option value="operario">Operario de Producción</option>
+                    <option value="almacenista">Almacenista</option>
+                    <option value="oficina">Personal de Oficina</option>
+                    <option value="mantenimiento">Mantenimiento</option>
+                    <option value="supervisor">Supervisor</option>
+                </select>
+                
+                <select class="filter-select" id="filter-riesgo">
+                    <option value="">Todos los niveles</option>
+                    <option value="bajo">Bajo</option>
+                    <option value="medio">Medio</option>
+                    <option value="alto">Alto</option>
+                    <option value="critico">Crítico</option>
+                </select>
+            </div>
+            
+            <table class="iperc-table">
+                <thead>
+                    <tr>
+                        <th>Puesto de Trabajo</th>
+                        <th>Peligro Identificado</th>
+                        <th>Tipo de Riesgo</th>
+                        <th>Nivel de Riesgo</th>
+                        <th>Controles Propuestos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Operario de Producción</td>
+                        <td>Exposición a ruido por encima de 85 dB</td>
+                        <td>Físico</td>
+                        <td class="tooltip">
+                            <span class="risk-level risk-high">Alto</span>
+                            <span class="tooltiptext">Probabilidad: Alta | Consecuencia: Daño auditivo permanente</span>
+                        </td>
+                        <td>Implementar protecciones auditivas, rotación de personal, mantenimiento de maquinaria</td>
+                    </tr>
+                    <tr>
+                        <td>Almacenista</td>
+                        <td>Manipulación manual de cargas pesadas</td>
+                        <td>Ergonómico</td>
+                        <td class="tooltip">
+                            <span class="risk-level risk-medium">Medio</span>
+                            <span class="tooltiptext">Probabilidad: Media | Consecuencia: Lesiones músculo-esqueléticas</span>
+                        </td>
+                        <td>Capacitación en técnicas de levantamiento, uso de carretillas, organización del almacén</td>
+                    </tr>
+                    <tr>
+                        <td>Personal de Oficina</td>
+                        <td>Posturas prolongadas frente al computador</td>
+                        <td>Ergonómico</td>
+                        <td class="tooltip">
+                            <span class="risk-level risk-medium">Medio</span>
+                            <span class="tooltiptext">Probabilidad: Alta | Consecuencia: Trastornos musculoesqueléticos</span>
+                        </td>
+                        <td>Sillas ergonómicas, pausas activas, capacitación en ergonomía</td>
+                    </tr>
+                    <tr>
+                        <td>Mantenimiento</td>
+                        <td>Trabajo con maquinaria en movimiento</td>
+                        <td>Mecánico</td>
+                        <td class="tooltip">
+                            <span class="risk-level risk-critical">Crítico</span>
+                            <span class="tooltiptext">Probabilidad: Media | Consecuencia: Amputaciones, muerte</span>
+                        </td>
+                        <td>Procedimientos LOTO, capacitación, EPP específico, señalización</td>
+                    </tr>
+                    <tr>
+                        <td>Supervisor</td>
+                        <td>Presión por cumplimiento de metas</td>
+                        <td>Psicosocial</td>
+                        <td class="tooltip">
+                            <span class="risk-level risk-medium">Medio</span>
+                            <span class="tooltiptext">Probabilidad: Alta | Consecuencia: Estrés, agotamiento</span>
+                        </td>
+                        <td>Revisión de metas, capacitación en liderazgo, programas de bienestar</td>
+                    </tr>
+                    <tr>
+                        <td>Operario de Laboratorio</td>
+                        <td>Manipulación de sustancias químicas</td>
+                        <td>Químico</td>
+                        <td class="tooltip">
+                            <span class="risk-level risk-high">Alto</span>
+                            <span class="tooltiptext">Probabilidad: Media | Consecuencia: Intoxicaciones, quemaduras</span>
+                        </td>
+                        <td>Campanas de extracción, EPP químico, hojas de seguridad, almacenamiento adecuado</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Control Hierarchy Section -->
+    <section class="controls" id="controles">
+        <div class="container">
+            <h2>Jerarquía de Controles</h2>
+            <p style="text-align: center; margin-bottom: 30px;">La jerarquía de controles es un sistema utilizado para minimizar o eliminar la exposición a peligros en el lugar de trabajo. Los controles más efectivos están en la parte superior de la pirámide.</p>
+            
+            <div class="hierarchy-container">
+                <div class="hierarchy-pyramid">
+                    <div class="pyramid-level level-1">
+                        <h3>1. Eliminación</h3>
+                        <img src="https://img.icons8.com/color/96/000000/delete-sign.png" alt="Eliminación">
+                        <p>Remover completamente el peligro del lugar de trabajo.</p>
+                    </div>
+                    <div class="pyramid-level level-2">
+                        <h3>2. Sustitución</h3>
+                        <img src="https://img.icons8.com/color/96/000000/replace.png" alt="Sustitución">
+                        <p>Reemplazar el peligro por uno menos riesgoso.</p>
+                    </div>
+                    <div class="pyramid-level level-3">
+                        <h3>3. Controles de Ingeniería</h3>
+                        <img src="https://img.icons8.com/color/96/000000/engineering.png" alt="Controles de Ingeniería">
+                        <p>Aislar a las personas del peligro mediante modificaciones físicas.</p>
+                    </div>
+                    <div class="pyramid-level level-4">
+                        <h3>4. Controles Administrativos</h3>
+                        <img src="https://img.icons8.com/color/96/000000/admin-settings-male.png" alt="Controles Administrativos">
+                        <p>Cambiar la forma en que las personas trabajan (capacitación, procedimientos, turnos).</p>
+                    </div>
+                    <div class="pyramid-level level-5">
+                        <h3>5. Equipo de Protección Personal (EPP)</h3>
+                        <img src="https://png.pngtree.com/png-clipart/20240606/original/pngtree-colorful-construction-labor-safety-helmet-png-image_15258742.png" alt="EPP">
+                        <p>Proteger al trabajador con equipo personal (última línea de defensa).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <h2>Galería por Sector</h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://dervishilaw.com/wp-content/uploads/2023/10/Bronx-Ladder-Fall-Lawyers.jpg" alt="Construcción" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Construcción</h3>
+                        <p>Riesgos típicos: caídas de altura, golpes por objetos, exposición a ruido, manejo de materiales pesados, trabajo en excavaciones.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://20963350.fs1.hubspotusercontent-na1.net/hubfs/20963350/Riesgo-el%C3%A9ctrico-en-el-trabajo.jpg" alt="Industrial" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Industrial</h3>
+                        <p>Riesgos típicos: contacto con maquinaria, exposición a sustancias químicas, ruido, temperaturas extremas, riesgos eléctricos.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Salud" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Salud</h3>
+                        <p>Riesgos típicos: exposición a agentes biológicos, carga psicosocial, movimientos repetitivos, manipulación de pacientes, turnos prolongados.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://www.lentesplus.com/media/wysiwyg/blog/mala-iluminacion.jpg" alt="Oficinas" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Oficinas</h3>
+                        <p>Riesgos típicos: trastornos musculoesqueléticos, fatiga visual, estrés laboral, sedentarismo, iluminación inadecuada.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://img.freepik.com/fotos-premium/profesor-ciencias-equipo-estudiantes-trabajando-quimicos-laboratorio_39730-1333.jpg" alt="Químico" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Químico</h3>
+                        <p>Riesgos típicos: exposición a sustancias tóxicas, riesgos de incendio/explosión, reacciones químicas no controladas, almacenamiento inadecuado.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Logística" class="gallery-img">
+                    <div class="gallery-content">
+                        <h3>Logística</h3>
+                        <p>Riesgos típicos: manipulación manual de cargas, uso de montacargas, organización del almacén, señalización, tránsito interno.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Norms & Resources Section -->
+    <section class="resources" id="normativa">
+        <div class="container">
+            <h2>Normativa y Recursos</h2>
+            
+            <div class="norms-list">
+                <div class="norm-item">
+                    <h3>Ley 29783 - Ley de Seguridad y Salud en el Trabajo (Perú)</h3>
+                    <p>Establece el marco legal para la gestión de la seguridad y salud en el trabajo en todos los sectores productivos.</p>
+                    <a href="https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=38" class="btn" style="margin-top: 10px;" target="_blank" rel="noopener">Ver texto legal</a>
+                </div>
+                
+                <div class="norm-item">
+                    <h3>Reglamento de la Ley de Seguridad y Salud en el Trabajo (DS 005-2012-TR)</h3>
+                    <p>Desarrolla los aspectos técnicos y procedimentales para la implementación del sistema de gestión de SST.</p>
+                    <a href="https://www.gob.pe/institucion/presidencia/normas-legales/462577-005-2012-tr" class="btn" style="margin-top: 10px;" target="_blank" rel="noopener">Ver reglamento</a>
+                </div>
+                
+                <div class="norm-item">
+                    <h3>Normas Técnicas Peruanas (NTP) sobre SST</h3>
+                    <p>Guías técnicas para la evaluación y control de diversos factores de riesgo laboral.</p>
+                    <a href="https://bioseguridad.minam.gob.pe/normatividad/normas-tecnicas/normas-tecnicas-peruanas/" class="btn" style="margin-top: 10px;" target="_blank" rel="noopener">Lista de NTPs</a>
+                </div>
+                
+                <div class="norm-item">
+                    <h3>Convenio 155 de la OIT</h3>
+                    <p>Convenio sobre seguridad y salud de los trabajadores y el medio ambiente de trabajo.</p>
+                    <a href="https://normlex.ilo.org/dyn/nrmlx_es/f?p=NORMLEXPUB:12100:0::NO:12100:P12100_INSTRUMENT_ID:312300:NO" class="btn" style="margin-top: 10px;" target="_blank" rel="noopener">Ver convenio</a>
+                </div>
+            </div>
+            
+            <h3 style="text-align: center; margin: 40px 0 20px;">Recursos Descargables</h3>
+            <div class="download-btns">
+                <a href="#" class="btn download-btn">Descargar Matriz IPERC</a>
+                <a href="#" class="btn download-btn">Descargar Checklist de Inspección</a>
+                <a href="#" class="btn download-btn">Descargar Plan de Capacitación</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#tipos-riesgos">Tipos de Riesgos</a></li>
+                        <li><a href="#matriz-iperc">Matriz IPERC</a></li>
+                        <li><a href="#controles">Jerarquía de Controles</a></li>
+                        <li><a href="#normativa">Normativa</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> asrr261104@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +51 979 338 307</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Iquitos, Perú</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Recursos Adicionales</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Blog de SST</a></li>
+                        <li><a href="#">Cursos en línea</a></li>
+                        <li><a href="#">Calculadoras de riesgos</a></li>
+                        <li><a href="#">Directorio de profesionales</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Guía Básica de Factores de Riesgo Laboral. Todos los derechos reservados.</p>
+                <p>Desarrollado para profesionales de seguridad y salud en el trabajo, estudiantes y empleadores.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tab functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons and contents
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+                    
+                    // Show corresponding content
+                    const tabId = btn.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // IPERC Matrix filtering
+            const filterPuesto = document.getElementById('filter-puesto');
+            const filterRiesgo = document.getElementById('filter-riesgo');
+            const tableRows = document.querySelectorAll('.iperc-table tbody tr');
+            
+            function filterTable() {
+                const puestoValue = filterPuesto.value;
+                const riesgoValue = filterRiesgo.value;
+                
+                tableRows.forEach(row => {
+                    const puestoCell = row.cells[0].textContent.toLowerCase();
+                    const riesgoCell = row.cells[3].textContent.toLowerCase();
+                    
+                    const puestoMatch = puestoValue === '' || puestoCell.includes(puestoValue);
+                    const riesgoMatch = riesgoValue === '' || riesgoCell.includes(riesgoValue);
+                    
+                    if (puestoMatch && riesgoMatch) {
+                        row.style.display = '';
+                    } else {
+                        row.style.display = 'none';
+                    }
+                });
+            }
+            
+            filterPuesto.addEventListener('change', filterTable);
+            filterRiesgo.addEventListener('change', filterTable);
+            
+            // Smooth scrolling for navigation
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        window.scrollTo({
+                            top: target.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Mobile menu toggle
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const nav = document.querySelector('nav ul');
+            
+            mobileMenuBtn.addEventListener('click', () => {
+                nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+            });
+            
+            // Close mobile menu when clicking a link
+            document.querySelectorAll('nav a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth <= 768) {
+                        nav.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
